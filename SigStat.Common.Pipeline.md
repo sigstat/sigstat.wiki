@@ -53,17 +53,11 @@ public class SigStat.Common.Pipeline.ParallelTransformPipeline
 
 ```
 
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `List<ITransformation>` | Items | List of transforms to be run parallel. | 
-
-
 Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `List<ITransformation>` | Items |  | 
 | `Logger` | Logger | Passes Logger to child items as well. | 
 | `Int32` | Progress | Gets the minimum progess of all the child items. | 
 
@@ -86,17 +80,11 @@ public class SigStat.Common.Pipeline.SequentialTransformPipeline
 
 ```
 
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `List<ITransformation>` | Items | List of transforms to be run in sequence. | 
-
-
 Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `List<ITransformation>` | Items |  | 
 | `Logger` | Logger | Passes Logger to child items as well. | 
 
 
