@@ -1,6 +1,6 @@
 ## `Dtw`
 
-Dynamic Time Warping algorithm test teszt komment 1
+Dynamic Time Warping algorithm
 ```csharp
 public class SigStat.Common.Algorithms.Dtw
 
