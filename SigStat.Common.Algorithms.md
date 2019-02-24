@@ -1,6 +1,6 @@
 ## `Dtw`
 
-Dynamic Time Warping algorithm - test if still works2
+Dynamic Time Warping algorithm
 ```csharp
 public class SigStat.Common.Algorithms.Dtw
 
