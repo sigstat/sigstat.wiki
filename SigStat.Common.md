@@ -11,7 +11,7 @@ public static class SigStat.Common.ArrayExtension
 | ---- | ---- | ---- | 
 | `T[]` | <sub>Clone(this T[])</sub> |  | 
 | `T[][]` | <sub>CreateNested(Int32, Int32)</sub> |  | 
-| `T[]` | <sub>ForEach(this T[], Action<T>)</sub> | Performs a given action on all items of the array and returns the original array. | 
+| `T[]` | <sub>ForEach(this T[], Action<T>)</sub> | <sub>Performs a given action on all items of the array and returns the original array.</sub> | 
 | `IEnumerable<T>` | <sub>GetColumn(this T[,], Int32)</sub> |  | 
 | `T[,]` | <sub>GetPart(this T[,], Int32, Int32, Int32, Int32)</sub> |  | 
 | `IEnumerable<T>` | <sub>GetRow(this T[,], Int32)</sub> |  | 
