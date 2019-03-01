@@ -1,4 +1,4 @@
-* [Home](www.github.com/sigstat/sigstat)
+* [Home](./Home)
 * [Alairas.Common](./Alairas.Common)
 * [SigStat.Common.Algorithms](./SigStat.Common.Algorithms)
 * [SigStat.Common.Helpers](./SigStat.Common.Helpers)
