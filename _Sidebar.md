@@ -1,4 +1,5 @@
 * [Home](./new_Home)
+* [API Documentation](./Home)
 * [Alairas.Common](./Alairas.Common)
 * [SigStat.Common.Algorithms](./SigStat.Common.Algorithms)
 * [SigStat.Common.Helpers](./SigStat.Common.Helpers)
