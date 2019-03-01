@@ -1,1 +1,11 @@
-
+* [Home](www.github.com/sigstat/sigstat)
+* [Alairas.Common](./Alairas.Common)
+* [SigStat.Common.Algorithms](./SigStat.Common.Algorithms)
+* [SigStat.Common.Helpers](./SigStat.Common.Helpers)
+* [SigStat.Common.Loaders](./SigStat.Common.Loaders)
+* [SigStat.Common](./SigStat.Common)
+* [SigStat.Common.Model](./SigStat.Common.Model)
+* [SigStat.Common.Pipeline](./SigStat.Common.Pipeline)
+* [SigStat.Common.PipelineItems.Classifiers](./SigStat.Common.PipelineItems.Classifiers)
+* [SigStat.Common.PipelineItems.Markers](./SigStat.Common.PipelineItems.Markers)
+* [SigStat.Common.Transforms](./SigStat.Common.Transforms)
