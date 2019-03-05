@@ -1,1 +1,1 @@
-Contact: sigstat@info.com
+Contact: info@sigstat.com
