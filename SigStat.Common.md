@@ -191,10 +191,12 @@ public static class SigStat.Common.ILoggerObjectExtensions
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
-| <sub>void</sub> | <sub>Error(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes an error log message.</sub> | 
-| <sub>void</sub> | <sub>Log(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes an informational log message.</sub> | 
-| <sub>void</sub> | <sub>Trace(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes a trace log message.</sub> | 
-| <sub>void</sub> | <sub>Warn(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes an warning log message.</sub> | 
+| <sub>void</sub> | <sub>LogCritical(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes an critical error log message.</sub> | 
+| <sub>void</sub> | <sub>LogDebug(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes an debug log message.</sub> | 
+| <sub>void</sub> | <sub>LogError(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes an error log message.</sub> | 
+| <sub>void</sub> | <sub>LogInformation(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes an informational log message.</sub> | 
+| <sub>void</sub> | <sub>LogTrace(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes a trace log message.</sub> | 
+| <sub>void</sub> | <sub>LogWarning(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes an warning log message.</sub> | 
 
 
 #### `ITransformation`
