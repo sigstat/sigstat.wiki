@@ -7,7 +7,7 @@ public interface SigStat.Common.PipelineItems.Transforms.Preprocessing.IInterpol
 
 ###### Methods
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>Double</sub> | <sub>GetValue(Double)</sub> | <sub></sub> | 
 
@@ -22,7 +22,7 @@ public abstract class SigStat.Common.PipelineItems.Transforms.Preprocessing.Inte
 
 ###### Properties
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>List<Double></sub> | <sub>FeatureValues</sub> | <sub></sub> | 
 | <sub>List<Double></sub> | <sub>TimeValues</sub> | <sub></sub> | 
@@ -30,7 +30,7 @@ public abstract class SigStat.Common.PipelineItems.Transforms.Preprocessing.Inte
 
 ###### Methods
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>Double</sub> | <sub>GetValue(Double)</sub> | <sub></sub> | 
 
@@ -45,7 +45,7 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.LinearInterpo
 
 ###### Methods
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>Double</sub> | <sub>GetValue(Double)</sub> | <sub></sub> | 
 
@@ -60,14 +60,14 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.NormalizeRota
 
 ###### Fields
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>List<FeatureDescriptor></sub> | <sub>OutputFeatures</sub> | <sub></sub> | 
 
 
 ###### Methods
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>void</sub> | <sub>Transform(Signature)</sub> | <sub></sub> | 
 
@@ -100,7 +100,7 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.ResampleTimeB
 
 ###### Fields
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>List<FeatureDescriptor></sub> | <sub>InputFeatures</sub> | <sub></sub> | 
 | <sub>List<FeatureDescriptor></sub> | <sub>OutputFeatures</sub> | <sub></sub> | 
@@ -109,7 +109,7 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.ResampleTimeB
 
 ###### Properties
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>IInterpolation</sub> | <sub>Interpolation</sub> | <sub></sub> | 
 | <sub>Double</sub> | <sub>TimeSlot</sub> | <sub></sub> | 
@@ -117,7 +117,7 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.ResampleTimeB
 
 ###### Methods
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>void</sub> | <sub>Transform(Signature)</sub> | <sub></sub> | 
 
@@ -133,7 +133,7 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.Scale
 
 ###### Fields
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>FeatureDescriptor</sub> | <sub>InputFeature</sub> | <sub></sub> | 
 | <sub>FeatureDescriptor</sub> | <sub>OutputFeature</sub> | <sub></sub> | 
@@ -141,7 +141,7 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.Scale
 
 ###### Properties
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>Double</sub> | <sub>NewMaxValue</sub> | <sub><para>NewMaxValue: upper bound of the interval, in which the input feature will be scaled</para></sub> | 
 | <sub>Double</sub> | <sub>NewMinValue</sub> | <sub><para>NewMinValue: lower bound of the interval, in which the input feature will be scaled</para></sub> | 
@@ -149,7 +149,7 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.Scale
 
 ###### Methods
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>void</sub> | <sub>Transform(Signature)</sub> | <sub></sub> | 
 
@@ -164,7 +164,7 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.TranslatePrep
 
 ###### Fields
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>FeatureDescriptor</sub> | <sub>InputFeature</sub> | <sub></sub> | 
 | <sub>FeatureDescriptor</sub> | <sub>OutputFeature</sub> | <sub></sub> | 
@@ -172,7 +172,7 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.TranslatePrep
 
 ###### Properties
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>OriginType</sub> | <sub>GoalOrigin</sub> | <sub></sub> | 
 | <sub>Double</sub> | <sub>NewOrigin</sub> | <sub></sub> | 
@@ -180,7 +180,7 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.TranslatePrep
 
 ###### Methods
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>void</sub> | <sub>Transform(Signature)</sub> | <sub></sub> | 
 
@@ -196,7 +196,7 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.UniformScale
 
 ###### Fields
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>FeatureDescriptor</sub> | <sub>BaseDimension</sub> | <sub></sub> | 
 | <sub>FeatureDescriptor</sub> | <sub>BaseDimensionOutput</sub> | <sub></sub> | 
@@ -206,7 +206,7 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.UniformScale
 
 ###### Properties
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>Double</sub> | <sub>NewMaxBaseValue</sub> | <sub>Upper bound of the interval, in which the base dimension will be scaled</sub> | 
 | <sub>Double</sub> | <sub>NewMinBaseValue</sub> | <sub>Lower bound of the interval, in which the base dimension will be scaled</sub> | 
@@ -215,7 +215,7 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.UniformScale
 
 ###### Methods
 
-| Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>void</sub> | <sub>Transform(Signature)</sub> | <sub></sub> | 
 
