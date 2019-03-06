@@ -35,6 +35,11 @@
 - [<sub>HSCPThinningStep</sub>](SigStat.Common.Algorithms#hscpthinningstep)
 - [<sub>PatternMatching3x3</sub>](SigStat.Common.Algorithms#patternmatching3x3)
 
+## [SigStat.Common.Framework.Exceptions](SigStat.Common.Framework.Exceptions)
+
+- [<sub>VerifierTestingException</sub>](SigStat.Common.Framework.Exceptions#verifiertestingexception)
+- [<sub>VerifierTrainingException</sub>](SigStat.Common.Framework.Exceptions#verifiertrainingexception)
+
 ## [SigStat.Common.Helpers](SigStat.Common.Helpers)
 
 - [<sub>IProgress</sub>](SigStat.Common.Helpers#iprogress)
