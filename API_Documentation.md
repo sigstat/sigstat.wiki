@@ -75,10 +75,14 @@
 
 ## [SigStat.Common.PipelineItems.Transforms.Preprocessing](SigStat.Common.PipelineItems.Transforms.Preprocessing)
 
+- [<sub>IInterpolation</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#iinterpolation)
+- [<sub>InterpolationBase</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#interpolationbase)
+- [<sub>LinearInterpolation</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#linearinterpolation)
 - [<sub>NormalizeRotation</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#normalizerotation)
 - [<sub>OriginType</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#origintype)
+- [<sub>ResampleTimeBased</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#resampletimebased)
 - [<sub>Scale</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#scale)
-- [<sub>Translate</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#translate)
+- [<sub>TranslatePreproc</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#translatepreproc)
 - [<sub>UniformScale</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#uniformscale)
 
 ## [SigStat.Common.Transforms](SigStat.Common.Transforms)

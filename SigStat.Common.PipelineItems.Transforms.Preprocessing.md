@@ -1,3 +1,55 @@
+#### `IInterpolation`
+
+```csharp
+public interface SigStat.Common.PipelineItems.Transforms.Preprocessing.IInterpolation
+
+```
+
+###### Methods
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>Double</sub> | <sub>GetValue(Double)</sub> | <sub></sub> | 
+
+
+#### `InterpolationBase`
+
+```csharp
+public abstract class SigStat.Common.PipelineItems.Transforms.Preprocessing.InterpolationBase
+    : IInterpolation
+
+```
+
+###### Properties
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>List<Double></sub> | <sub>FeatureValues</sub> | <sub></sub> | 
+| <sub>List<Double></sub> | <sub>TimeValues</sub> | <sub></sub> | 
+
+
+###### Methods
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>Double</sub> | <sub>GetValue(Double)</sub> | <sub></sub> | 
+
+
+#### `LinearInterpolation`
+
+```csharp
+public class SigStat.Common.PipelineItems.Transforms.Preprocessing.LinearInterpolation
+    : InterpolationBase, IInterpolation
+
+```
+
+###### Methods
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>Double</sub> | <sub>GetValue(Double)</sub> | <sub></sub> | 
+
+
 #### `NormalizeRotation`
 
 ```csharp
@@ -5,6 +57,13 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.NormalizeRota
     : PipelineBase, ILoggerObject, IProgress, IPipelineIO, ITransformation
 
 ```
+
+###### Fields
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>List<FeatureDescriptor></sub> | <sub>OutputFeatures</sub> | <sub></sub> | 
+
 
 ###### Methods
 
@@ -31,6 +90,38 @@ Enum
 | <sub>3</sub> | <sub>Predefined</sub> | <sub></sub> | 
 
 
+#### `ResampleTimeBased`
+
+```csharp
+public class SigStat.Common.PipelineItems.Transforms.Preprocessing.ResampleTimeBased
+    : PipelineBase, ILoggerObject, IProgress, IPipelineIO, ITransformation
+
+```
+
+###### Fields
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>List<FeatureDescriptor></sub> | <sub>InputFeatures</sub> | <sub></sub> | 
+| <sub>List<FeatureDescriptor></sub> | <sub>OutputFeatures</sub> | <sub></sub> | 
+| <sub>List<Double></sub> | <sub>ResampledTimestamps</sub> | <sub></sub> | 
+
+
+###### Properties
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>IInterpolation</sub> | <sub>Interpolation</sub> | <sub></sub> | 
+| <sub>Double</sub> | <sub>TimeSlot</sub> | <sub></sub> | 
+
+
+###### Methods
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>void</sub> | <sub>Transform(Signature)</sub> | <sub></sub> | 
+
+
 #### `Scale`
 
 <sub>Maps values of a feature to a specific range.  <para>InputFeature: feature to be scaled.</para><para>OutputFeature: output feature for scaled InputFeature&gt;</para></sub>
@@ -39,6 +130,14 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.Scale
     : PipelineBase, ILoggerObject, IProgress, IPipelineIO, ITransformation
 
 ```
+
+###### Fields
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>FeatureDescriptor</sub> | <sub>InputFeature</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor</sub> | <sub>OutputFeature</sub> | <sub></sub> | 
+
 
 ###### Properties
 
@@ -55,13 +154,21 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.Scale
 | <sub>void</sub> | <sub>Transform(Signature)</sub> | <sub></sub> | 
 
 
-#### `Translate`
+#### `TranslatePreproc`
 
 ```csharp
-public class SigStat.Common.PipelineItems.Transforms.Preprocessing.Translate
+public class SigStat.Common.PipelineItems.Transforms.Preprocessing.TranslatePreproc
     : PipelineBase, ILoggerObject, IProgress, IPipelineIO, ITransformation
 
 ```
+
+###### Fields
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>FeatureDescriptor</sub> | <sub>InputFeature</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor</sub> | <sub>OutputFeature</sub> | <sub></sub> | 
+
 
 ###### Properties
 
@@ -86,6 +193,16 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.UniformScale
     : PipelineBase, ILoggerObject, IProgress, IPipelineIO, ITransformation
 
 ```
+
+###### Fields
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>FeatureDescriptor</sub> | <sub>BaseDimension</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor</sub> | <sub>BaseDimensionOutput</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor</sub> | <sub>ProportionalDimension</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor</sub> | <sub>ProportionalDimensionOutput</sub> | <sub></sub> | 
+
 
 ###### Properties
 
