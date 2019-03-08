@@ -7,7 +7,7 @@ public class SigStat.Common.PipelineItems.Classifiers.DtwClassifier
 
 ```
 
-###### Fields
+###### Properties
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 

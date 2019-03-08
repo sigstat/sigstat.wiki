@@ -274,7 +274,7 @@ Enum
 
 #### `PipelineBase`
 
-<sub>TODO: Ideiglenes osztaly, C# 8.0 ban ezt atalakitani default implementacios interface be.  IProgress, ILogger, IPipelineIO default implementacioja.</sub>
+<sub>TODO: Ideiglenes osztaly, C# 8.0 ban ezt atalakitani default implementacios interface be.  ILoggerObject, IProgress, IPipelineIO default implementacioja.</sub>
 ```csharp
 public abstract class SigStat.Common.PipelineBase
     : ILoggerObject, IProgress, IPipelineIO
