@@ -36,9 +36,7 @@ public class SigStat.Common.Transforms.AddVector
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>List<FeatureDescriptor<List<Double>>></sub> | <sub>Inputs</sub> | <sub></sub> | 
-| <sub>FeatureDescriptor<List<List<Double>>></sub> | <sub>InputsFD</sub> | <sub></sub> | 
 | <sub>List<FeatureDescriptor<List<Double>>></sub> | <sub>Outputs</sub> | <sub></sub> | 
-| <sub>FeatureDescriptor<List<List<Double>>></sub> | <sub>OutputsFD</sub> | <sub></sub> | 
 
 
 ###### Methods

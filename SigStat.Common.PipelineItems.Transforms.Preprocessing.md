@@ -58,11 +58,15 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.NormalizeRota
 
 ```
 
-###### Fields
+###### Properties
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
-| <sub>List<FeatureDescriptor></sub> | <sub>OutputFeatures</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor<List<Double>></sub> | <sub>InputT</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor<List<Double>></sub> | <sub>InputX</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor<List<Double>></sub> | <sub>InputY</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor<List<Double>></sub> | <sub>OutputX</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor<List<Double>></sub> | <sub>OutputY</sub> | <sub></sub> | 
 
 
 ###### Methods
