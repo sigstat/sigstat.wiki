@@ -331,23 +331,13 @@ public class SigStat.Common.Sampler
 
 ```
 
-###### Properties
-
-| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
-| --- | --- | --- | 
-| <sub>Int32</sub> | <sub>BatchSize</sub> | <sub></sub> | 
-
-
 ###### Methods
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
-| <sub>void</sub> | <sub>Init(Signer)</sub> | <sub>Initialize the Sampler with a Signer's Signatures.</sub> | 
-| <sub>void</sub> | <sub>Init(List<Signer>)</sub> | <sub>Initialize the Sampler with a Signer's Signatures.</sub> | 
-| <sub>void</sub> | <sub>Init(List<Signature>)</sub> | <sub>Initialize the Sampler with a Signer's Signatures.</sub> | 
-| <sub>List<Signature></sub> | <sub>SampleForgeryTests(Func<List<Signature>, List<Signature>>)</sub> | <sub>Samples a batch of forged signatures to test on.</sub> | 
-| <sub>List<Signature></sub> | <sub>SampleGenuineTests(Func<List<Signature>, List<Signature>>)</sub> | <sub>Samples a batch of genuine test signatures to test on.</sub> | 
-| <sub>List<Signature></sub> | <sub>SampleReferences(Func<List<Signature>, List<Signature>>)</sub> | <sub>Samples a batch of genuine reference signatures to train on.</sub> | 
+| <sub>List<Signature></sub> | <sub>SampleForgeryTests(List<Signature>)</sub> | <sub>Samples a batch of forged signatures to test on.</sub> | 
+| <sub>List<Signature></sub> | <sub>SampleGenuineTests(List<Signature>)</sub> | <sub>Samples a batch of genuine test signatures to test on.</sub> | 
+| <sub>List<Signature></sub> | <sub>SampleReferences(List<Signature>)</sub> | <sub>Samples a batch of genuine reference signatures to train on.</sub> | 
 
 
 #### `Signature`
