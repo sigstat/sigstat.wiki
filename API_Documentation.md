@@ -81,7 +81,6 @@
 ## [SigStat.Common.PipelineItems.Transforms.Preprocessing](SigStat.Common.PipelineItems.Transforms.Preprocessing)
 
 - [<sub>IInterpolation</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#iinterpolation)
-- [<sub>InterpolationBase</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#interpolationbase)
 - [<sub>LinearInterpolation</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#linearinterpolation)
 - [<sub>NormalizeRotation</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#normalizerotation)
 - [<sub>OriginType</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#origintype)

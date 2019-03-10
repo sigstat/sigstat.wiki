@@ -5,21 +5,6 @@ public interface SigStat.Common.PipelineItems.Transforms.Preprocessing.IInterpol
 
 ```
 
-###### Methods
-
-| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
-| --- | --- | --- | 
-| <sub>Double</sub> | <sub>GetValue(Double)</sub> | <sub></sub> | 
-
-
-#### `InterpolationBase`
-
-```csharp
-public abstract class SigStat.Common.PipelineItems.Transforms.Preprocessing.InterpolationBase
-    : IInterpolation
-
-```
-
 ###### Properties
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
@@ -39,9 +24,17 @@ public abstract class SigStat.Common.PipelineItems.Transforms.Preprocessing.Inte
 
 ```csharp
 public class SigStat.Common.PipelineItems.Transforms.Preprocessing.LinearInterpolation
-    : InterpolationBase, IInterpolation
+    : IInterpolation
 
 ```
+
+###### Properties
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>List<Double></sub> | <sub>FeatureValues</sub> | <sub></sub> | 
+| <sub>List<Double></sub> | <sub>TimeValues</sub> | <sub></sub> | 
+
 
 ###### Methods
 
@@ -106,9 +99,11 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.ResampleTimeB
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
-| <sub>List<FeatureDescriptor></sub> | <sub>InputFeatures</sub> | <sub></sub> | 
+| <sub>List<FeatureDescriptor<List<Double>>></sub> | <sub>InputFeatures</sub> | <sub></sub> | 
 | <sub>IInterpolation</sub> | <sub>Interpolation</sub> | <sub></sub> | 
-| <sub>List<FeatureDescriptor></sub> | <sub>OutputFeatures</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor<List<Double>></sub> | <sub>OriginalTFeature</sub> | <sub></sub> | 
+| <sub>List<FeatureDescriptor<List<Double>>></sub> | <sub>OutputFeatures</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor<List<Double>></sub> | <sub>ResampledTFeature</sub> | <sub></sub> | 
 | <sub>List<Double></sub> | <sub>ResampledTimestamps</sub> | <sub></sub> | 
 | <sub>Double</sub> | <sub>TimeSlot</sub> | <sub></sub> | 
 
@@ -133,10 +128,10 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.Scale
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
-| <sub>FeatureDescriptor</sub> | <sub>InputFeature</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor<List<Double>></sub> | <sub>InputFeature</sub> | <sub></sub> | 
 | <sub>Double</sub> | <sub>NewMaxValue</sub> | <sub><para>NewMaxValue: upper bound of the interval, in which the input feature will be scaled</para></sub> | 
 | <sub>Double</sub> | <sub>NewMinValue</sub> | <sub><para>NewMinValue: lower bound of the interval, in which the input feature will be scaled</para></sub> | 
-| <sub>FeatureDescriptor</sub> | <sub>OutputFeature</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor<List<Double>></sub> | <sub>OutputFeature</sub> | <sub></sub> | 
 
 
 ###### Methods
