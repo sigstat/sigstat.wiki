@@ -313,6 +313,13 @@ public class SigStat.Common.Result
 
 ```
 
+###### Fields
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>Double</sub> | <sub>Aer</sub> | <sub>Average Error Rate</sub> | 
+
+
 #### `Sampler`
 
 <sub>Takes samples from a set of `SigStat.Common.Signature`s by given sampling strategies.  Use this to fine-tune the `SigStat.Common.VerifierBenchmark`</sub>
