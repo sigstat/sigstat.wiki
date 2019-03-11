@@ -1,3 +1,17 @@
+#### `BenchmarkBuilder`
+
+```csharp
+public static class SigStat.Common.Loaders.BenchmarkBuilder
+
+```
+
+###### Static Methods
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>VerifierBenchmark</sub> | <sub>Build(BenchmarkConfig)</sub> | <sub></sub> | 
+
+
 #### `DataSetLoader`
 
 <sub>Abstract loader class to inherit from. Implements ILogger.</sub>

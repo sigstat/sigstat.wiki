@@ -1,3 +1,32 @@
+#### `BenchmarkConfig`
+
+```csharp
+public class SigStat.Common.Helpers.BenchmarkConfig
+
+```
+
+###### Properties
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>String</sub> | <sub>Database</sub> | <sub></sub> | 
+| <sub>String</sub> | <sub>Filter</sub> | <sub></sub> | 
+| <sub>String</sub> | <sub>Interpolation</sub> | <sub></sub> | 
+| <sub>String</sub> | <sub>ResamplingType</sub> | <sub></sub> | 
+| <sub>Boolean</sub> | <sub>Rotation</sub> | <sub></sub> | 
+| <sub>String</sub> | <sub>Sampling</sub> | <sub></sub> | 
+| <sub>String</sub> | <sub>Scaling</sub> | <sub></sub> | 
+| <sub>String</sub> | <sub>Translation</sub> | <sub></sub> | 
+| <sub>String</sub> | <sub>UniformScaling</sub> | <sub></sub> | 
+
+
+###### Methods
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>BenchmarkConfig</sub> | <sub>FromString(String)</sub> | <sub></sub> | 
+
+
 #### `IProgress`
 
 <sub>Enables progress tracking by expsoing the `SigStat.Common.Helpers.IProgress.Progress` property and the `SigStat.Common.Helpers.IProgress.ProgressChanged` event.</sub>

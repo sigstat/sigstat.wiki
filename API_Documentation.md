@@ -42,12 +42,14 @@
 
 ## [SigStat.Common.Helpers](SigStat.Common.Helpers)
 
+- [<sub>BenchmarkConfig</sub>](SigStat.Common.Helpers#benchmarkconfig)
 - [<sub>IProgress</sub>](SigStat.Common.Helpers#iprogress)
 - [<sub>SerializationHelper</sub>](SigStat.Common.Helpers#serializationhelper)
 - [<sub>SimpleConsoleLogger</sub>](SigStat.Common.Helpers#simpleconsolelogger)
 
 ## [SigStat.Common.Loaders](SigStat.Common.Loaders)
 
+- [<sub>BenchmarkBuilder</sub>](SigStat.Common.Loaders#benchmarkbuilder)
 - [<sub>DataSetLoader</sub>](SigStat.Common.Loaders#datasetloader)
 - [<sub>IDataSetLoader</sub>](SigStat.Common.Loaders#idatasetloader)
 - [<sub>ImageLoader</sub>](SigStat.Common.Loaders#imageloader)
