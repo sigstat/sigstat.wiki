@@ -1,3 +1,26 @@
+#### `CubicInterpolation`
+
+```csharp
+public class SigStat.Common.PipelineItems.Transforms.Preprocessing.CubicInterpolation
+    : IInterpolation
+
+```
+
+###### Properties
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>List<Double></sub> | <sub>FeatureValues</sub> | <sub></sub> | 
+| <sub>List<Double></sub> | <sub>TimeValues</sub> | <sub></sub> | 
+
+
+###### Methods
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>Double</sub> | <sub>GetValue(Double)</sub> | <sub></sub> | 
+
+
 #### `FillPenUpDurations`
 
 ```csharp

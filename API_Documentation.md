@@ -82,6 +82,7 @@
 
 ## [SigStat.Common.PipelineItems.Transforms.Preprocessing](SigStat.Common.PipelineItems.Transforms.Preprocessing)
 
+- [<sub>CubicInterpolation</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#cubicinterpolation)
 - [<sub>FillPenUpDurations</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#fillpenupdurations)
 - [<sub>IInterpolation</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#iinterpolation)
 - [<sub>LinearInterpolation</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#linearinterpolation)
