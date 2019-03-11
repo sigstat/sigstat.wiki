@@ -313,16 +313,6 @@ public class SigStat.Common.Result
 
 ```
 
-###### Fields
-
-| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
-| --- | --- | --- | 
-| <sub>Double</sub> | <sub>Aer</sub> | <sub>Average Error Rate</sub> | 
-| <sub>Double</sub> | <sub>Far</sub> | <sub>False Acceptance Rate</sub> | 
-| <sub>Double</sub> | <sub>Frr</sub> | <sub>False Rejection Rate</sub> | 
-| <sub>String</sub> | <sub>Signer</sub> | <sub>Identifier of the `SigStat.Common.Result.Signer`</sub> | 
-
-
 #### `Sampler`
 
 <sub>Takes samples from a set of `SigStat.Common.Signature`s by given sampling strategies.  Use this to fine-tune the `SigStat.Common.VerifierBenchmark`</sub>
