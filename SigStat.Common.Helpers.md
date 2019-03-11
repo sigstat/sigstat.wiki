@@ -17,14 +17,21 @@ public class SigStat.Common.Helpers.BenchmarkConfig
 | <sub>String</sub> | <sub>Sampling</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Scaling</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Translation</sub> | <sub></sub> | 
-| <sub>String</sub> | <sub>UniformScaling</sub> | <sub></sub> | 
 
 
 ###### Methods
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
-| <sub>BenchmarkConfig</sub> | <sub>FromString(String)</sub> | <sub></sub> | 
+| <sub>BenchmarkConfig</sub> | <sub>FromJsonFile(String)</sub> | <sub></sub> | 
+| <sub>BenchmarkConfig</sub> | <sub>FromJsonString(String)</sub> | <sub></sub> | 
+
+
+###### Static Methods
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>List<BenchmarkConfig></sub> | <sub>GenerateConfigurations()</sub> | <sub></sub> | 
 
 
 #### `IProgress`
