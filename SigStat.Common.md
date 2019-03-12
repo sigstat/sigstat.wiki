@@ -194,9 +194,11 @@ public static class SigStat.Common.ILoggerObjectExtensions
 | <sub>void</sub> | <sub>LogCritical(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes an critical error log message.</sub> | 
 | <sub>void</sub> | <sub>LogDebug(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes an debug log message.</sub> | 
 | <sub>void</sub> | <sub>LogError(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes an error log message.</sub> | 
+| <sub>void</sub> | <sub>LogError(this ILoggerObject, Exception, String, Object[])</sub> | <sub>Formats and writes an error log message.</sub> | 
 | <sub>void</sub> | <sub>LogInformation(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes an informational log message.</sub> | 
 | <sub>void</sub> | <sub>LogTrace(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes a trace log message.</sub> | 
 | <sub>void</sub> | <sub>LogWarning(this ILoggerObject, String, Object[])</sub> | <sub>Formats and writes an warning log message.</sub> | 
+| <sub>void</sub> | <sub>LogWarning(this ILoggerObject, Exception, String, Object[])</sub> | <sub>Formats and writes an warning log message.</sub> | 
 
 
 #### `ITransformation`
