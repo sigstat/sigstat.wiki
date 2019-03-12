@@ -54,6 +54,7 @@
 - [<sub>IDataSetLoader</sub>](SigStat.Common.Loaders#idatasetloader)
 - [<sub>ImageLoader</sub>](SigStat.Common.Loaders#imageloader)
 - [<sub>ImageSaver</sub>](SigStat.Common.Loaders#imagesaver)
+- [<sub>MCYTLoader</sub>](SigStat.Common.Loaders#mcytloader)
 - [<sub>Svc2004</sub>](SigStat.Common.Loaders#svc2004)
 - [<sub>Svc2004Loader</sub>](SigStat.Common.Loaders#svc2004loader)
 
