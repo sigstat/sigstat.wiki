@@ -10,6 +10,8 @@
 - [<sub>Baseline</sub>](SigStat.Common#baseline)
 - [<sub>BasicMetadataExtraction</sub>](SigStat.Common#basicmetadataextraction)
 - [<sub>BenchmarkResults</sub>](SigStat.Common#benchmarkresults)
+- [<sub>DistanceMatrix<TRowKey, TColumnKey, TValue></sub>](SigStat.Common#distancematrixtrowkey-tcolumnkey-tvalue)
+- [<sub>ErrorRate</sub>](SigStat.Common#errorrate)
 - [<sub>FeatureDescriptor</sub>](SigStat.Common#featuredescriptor)
 - [<sub>FeatureDescriptor<T></sub>](SigStat.Common#featuredescriptort)
 - [<sub>Features</sub>](SigStat.Common#features)
@@ -79,6 +81,7 @@
 
 - [<sub>DtwClassifier</sub>](SigStat.Common.PipelineItems.Classifiers#dtwclassifier)
 - [<sub>DtwSignerModel</sub>](SigStat.Common.PipelineItems.Classifiers#dtwsignermodel)
+- [<sub>OptimalDtwClassifier</sub>](SigStat.Common.PipelineItems.Classifiers#optimaldtwclassifier)
 - [<sub>WeightedClassifier</sub>](SigStat.Common.PipelineItems.Classifiers#weightedclassifier)
 
 ## [SigStat.Common.PipelineItems.Transforms.Preprocessing](SigStat.Common.PipelineItems.Transforms.Preprocessing)

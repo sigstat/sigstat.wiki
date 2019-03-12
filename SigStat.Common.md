@@ -79,6 +79,42 @@ public struct SigStat.Common.BenchmarkResults
 | <sub>List<Result></sub> | <sub>SignerResults</sub> | <sub>List that contains the `SigStat.Common.Result`s for each `SigStat.Common.Signer`</sub> | 
 
 
+#### `DistanceMatrix<TRowKey, TColumnKey, TValue>`
+
+```csharp
+public class SigStat.Common.DistanceMatrix<TRowKey, TColumnKey, TValue>
+
+```
+
+###### Properties
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>TValue</sub> | <sub>Item</sub> | <sub></sub> | 
+
+
+#### `ErrorRate`
+
+```csharp
+public struct SigStat.Common.ErrorRate
+
+```
+
+###### Fields
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>Double</sub> | <sub>Far</sub> | <sub></sub> | 
+| <sub>Double</sub> | <sub>Frr</sub> | <sub></sub> | 
+
+
+###### Properties
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>Double</sub> | <sub>Aer</sub> | <sub></sub> | 
+
+
 #### `FeatureDescriptor`
 
 <sub>Represents a feature with name and type.</sub>
@@ -320,6 +356,9 @@ public class SigStat.Common.Result
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>Double</sub> | <sub>Aer</sub> | <sub>Average Error Rate</sub> | 
+| <sub>Double</sub> | <sub>Far</sub> | <sub>False Acceptance Rate</sub> | 
+| <sub>Double</sub> | <sub>Frr</sub> | <sub>False Rejection Rate</sub> | 
+| <sub>String</sub> | <sub>Signer</sub> | <sub>Identifier of the `SigStat.Common.Result.Signer`</sub> | 
 
 
 #### `Sampler`
