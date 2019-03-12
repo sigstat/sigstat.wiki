@@ -484,6 +484,7 @@ public class SigStat.Common.VerifierBenchmark
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
+| <sub>void</sub> | <sub>Dump(String)</sub> | <sub></sub> | 
 | <sub>BenchmarkResults</sub> | <sub>Execute(Boolean = True)</sub> | <sub>Execute the benchmarking process.</sub> | 
 
 

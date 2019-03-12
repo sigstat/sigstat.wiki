@@ -24,13 +24,15 @@ public class SigStat.Common.Helpers.BenchmarkConfig
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>BenchmarkConfig</sub> | <sub>FromJsonFile(String)</sub> | <sub></sub> | 
-| <sub>BenchmarkConfig</sub> | <sub>FromJsonString(String)</sub> | <sub></sub> | 
+| <sub>String</sub> | <sub>ToJsonString()</sub> | <sub></sub> | 
+| <sub>String</sub> | <sub>ToShortString()</sub> | <sub></sub> | 
 
 
 ###### Static Methods
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
+| <sub>BenchmarkConfig</sub> | <sub>FromJsonString(String)</sub> | <sub></sub> | 
 | <sub>List<BenchmarkConfig></sub> | <sub>GenerateConfigurations()</sub> | <sub></sub> | 
 
 
@@ -85,6 +87,13 @@ public class SigStat.Common.Helpers.SimpleConsoleLogger
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>LogLevel</sub> | <sub>LogLevel</sub> | <sub>All events below this level will be filtered</sub> | 
+
+
+###### Events
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>EventHandler<String></sub> | <sub>Logged</sub> | <sub></sub> | 
 
 
 ###### Methods
