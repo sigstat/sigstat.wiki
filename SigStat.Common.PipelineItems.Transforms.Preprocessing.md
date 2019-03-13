@@ -33,14 +33,38 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.FillPenUpDura
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
-| <sub>Int32</sub> | <sub>FillUpTimeSlot</sub> | <sub></sub> | 
 | <sub>List<FeatureDescriptor<List<Double>>></sub> | <sub>InputFeatures</sub> | <sub></sub> | 
 | <sub>IInterpolation</sub> | <sub>Interpolation</sub> | <sub></sub> | 
 | <sub>List<FeatureDescriptor<List<Double>>></sub> | <sub>OutputFeatures</sub> | <sub></sub> | 
-| <sub>List<PenUpDuration></sub> | <sub>PenUpDurations</sub> | <sub></sub> | 
-| <sub>FeatureDescriptor<List<Boolean>></sub> | <sub>PenUpInputFeature</sub> | <sub></sub> | 
 | <sub>FeatureDescriptor<List<Double>></sub> | <sub>TimeInputFeature</sub> | <sub></sub> | 
 | <sub>FeatureDescriptor<List<Double>></sub> | <sub>TimeOutputFeature</sub> | <sub></sub> | 
+| <sub>List<TimeSlot></sub> | <sub>TimeSlots</sub> | <sub></sub> | 
+
+
+###### Methods
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>void</sub> | <sub>Transform(Signature)</sub> | <sub></sub> | 
+
+
+#### `FilterPoints`
+
+```csharp
+public class SigStat.Common.PipelineItems.Transforms.Preprocessing.FilterPoints
+    : PipelineBase, ILoggerObject, IProgress, IPipelineIO, ITransformation
+
+```
+
+###### Properties
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>List<FeatureDescriptor<List<Double>>></sub> | <sub>InputFeatures</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor<List<Double>></sub> | <sub>KeyFeatureInput</sub> | <sub></sub> | 
+| <sub>FeatureDescriptor<List<Double>></sub> | <sub>KeyFeatureOutput</sub> | <sub></sub> | 
+| <sub>List<FeatureDescriptor<List<Double>>></sub> | <sub>OutputFeatures</sub> | <sub></sub> | 
+| <sub>Int32</sub> | <sub>Percentile</sub> | <sub></sub> | 
 
 
 ###### Methods
@@ -137,22 +161,6 @@ Enum
 | <sub>1</sub> | <sub>Minimum</sub> | <sub></sub> | 
 | <sub>2</sub> | <sub>Maximum</sub> | <sub></sub> | 
 | <sub>3</sub> | <sub>Predefined</sub> | <sub></sub> | 
-
-
-#### `PenUpDuration`
-
-```csharp
-public class SigStat.Common.PipelineItems.Transforms.Preprocessing.PenUpDuration
-
-```
-
-###### Properties
-
-| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
-| --- | --- | --- | 
-| <sub>Double</sub> | <sub>EndTime</sub> | <sub></sub> | 
-| <sub>Double</sub> | <sub>Length</sub> | <sub></sub> | 
-| <sub>Double</sub> | <sub>StartTime</sub> | <sub></sub> | 
 
 
 #### `ResampleSamplesCountBased`

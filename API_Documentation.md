@@ -88,11 +88,11 @@
 
 - [<sub>CubicInterpolation</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#cubicinterpolation)
 - [<sub>FillPenUpDurations</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#fillpenupdurations)
+- [<sub>FilterPoints</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#filterpoints)
 - [<sub>IInterpolation</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#iinterpolation)
 - [<sub>LinearInterpolation</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#linearinterpolation)
 - [<sub>NormalizeRotation</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#normalizerotation)
 - [<sub>OriginType</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#origintype)
-- [<sub>PenUpDuration</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#penupduration)
 - [<sub>ResampleSamplesCountBased</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#resamplesamplescountbased)
 - [<sub>ResampleTimeBased</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#resampletimebased)
 - [<sub>Scale</sub>](SigStat.Common.PipelineItems.Transforms.Preprocessing#scale)
