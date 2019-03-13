@@ -10,6 +10,7 @@ public class SigStat.Common.Helpers.BenchmarkConfig
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>String</sub> | <sub>Database</sub> | <sub></sub> | 
+| <sub>String</sub> | <sub>Features</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Filter</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Interpolation</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>ResamplingType</sub> | <sub></sub> | 
