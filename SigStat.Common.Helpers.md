@@ -16,8 +16,7 @@ public class SigStat.Common.Helpers.BenchmarkConfig
 | <sub>String</sub> | <sub>ResamplingType</sub> | <sub></sub> | 
 | <sub>Boolean</sub> | <sub>Rotation</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Sampling</sub> | <sub></sub> | 
-| <sub>String</sub> | <sub>Scaling</sub> | <sub></sub> | 
-| <sub>String</sub> | <sub>Translation</sub> | <sub></sub> | 
+| <sub>ValueTuple<String, String></sub> | <sub>TranslationScaling</sub> | <sub></sub> | 
 
 
 ###### Methods
