@@ -9,6 +9,7 @@ public class SigStat.Common.Helpers.BenchmarkConfig
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
+| <sub>String</sub> | <sub>Classifier</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Database</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Features</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Filter</sub> | <sub></sub> | 
