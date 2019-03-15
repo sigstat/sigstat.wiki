@@ -12,13 +12,12 @@ public class SigStat.Common.Helpers.BenchmarkConfig
 | <sub>String</sub> | <sub>Classifier</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Database</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Features</sub> | <sub></sub> | 
-| <sub>String</sub> | <sub>Filter</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Interpolation</sub> | <sub></sub> | 
 | <sub>Double</sub> | <sub>ResamplingParam</sub> | <sub></sub> | 
-| <sub>String</sub> | <sub>ResamplingType</sub> | <sub></sub> | 
+| <sub>String</sub> | <sub>ResamplingType_Filter</sub> | <sub></sub> | 
 | <sub>Boolean</sub> | <sub>Rotation</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Sampling</sub> | <sub></sub> | 
-| <sub>ValueTuple<String, String></sub> | <sub>TranslationScaling</sub> | <sub></sub> | 
+| <sub>ValueTuple<String, String></sub> | <sub>Translation_Scaling</sub> | <sub></sub> | 
 
 
 ###### Methods
