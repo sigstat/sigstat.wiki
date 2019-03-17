@@ -26,6 +26,7 @@ public class SigStat.Common.Helpers.BenchmarkConfig
 | --- | --- | --- | 
 | <sub>BenchmarkConfig</sub> | <sub>FromJsonFile(String)</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>ToJsonString()</sub> | <sub></sub> | 
+| <sub>IEnumerable<KeyValuePair<String, String>></sub> | <sub>ToKeyValuePairs()</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>ToShortString()</sub> | <sub></sub> | 
 
 
