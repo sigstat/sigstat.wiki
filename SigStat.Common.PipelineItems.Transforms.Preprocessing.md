@@ -180,7 +180,6 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.ResampleSampl
 | <sub>FeatureDescriptor<List<Double>></sub> | <sub>OriginalTFeature</sub> | <sub></sub> | 
 | <sub>List<FeatureDescriptor<List<Double>>></sub> | <sub>OutputFeatures</sub> | <sub></sub> | 
 | <sub>FeatureDescriptor<List<Double>></sub> | <sub>ResampledTFeature</sub> | <sub></sub> | 
-| <sub>List<Double></sub> | <sub>ResampledTimestamps</sub> | <sub></sub> | 
 
 
 ###### Methods

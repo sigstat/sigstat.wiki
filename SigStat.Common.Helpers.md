@@ -112,7 +112,7 @@ public class SigStat.Common.Helpers.SimpleConsoleLogger
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
-| <sub>EventHandler<String></sub> | <sub>Logged</sub> | <sub></sub> | 
+| <sub>ErrorEventHandler</sub> | <sub>Logged</sub> | <sub></sub> | 
 
 
 ###### Methods
