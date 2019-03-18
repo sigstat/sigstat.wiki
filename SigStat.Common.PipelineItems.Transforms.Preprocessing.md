@@ -38,7 +38,6 @@ public class SigStat.Common.PipelineItems.Transforms.Preprocessing.FillPenUpDura
 | <sub>List<FeatureDescriptor<List<Double>>></sub> | <sub>OutputFeatures</sub> | <sub></sub> | 
 | <sub>FeatureDescriptor<List<Double>></sub> | <sub>TimeInputFeature</sub> | <sub></sub> | 
 | <sub>FeatureDescriptor<List<Double>></sub> | <sub>TimeOutputFeature</sub> | <sub></sub> | 
-| <sub>List<TimeSlot></sub> | <sub>TimeSlots</sub> | <sub></sub> | 
 
 
 ###### Methods
