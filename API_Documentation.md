@@ -76,6 +76,7 @@
 - [<sub>ImageLoader</sub>](SigStat.Common.Loaders#imageloader)
 - [<sub>ImageSaver</sub>](SigStat.Common.Loaders#imagesaver)
 - [<sub>MCYTLoader</sub>](SigStat.Common.Loaders#mcytloader)
+- [<sub>SigComp11DutchLoader</sub>](SigStat.Common.Loaders#sigcomp11dutchloader)
 - [<sub>Svc2004</sub>](SigStat.Common.Loaders#svc2004)
 - [<sub>Svc2004Loader</sub>](SigStat.Common.Loaders#svc2004loader)
 

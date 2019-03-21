@@ -472,6 +472,13 @@ public class SigStat.Common.Signer
 | <sub>List<Signature></sub> | <sub>Signatures</sub> | <sub>List of signatures that belong to the signer.  (Their origin is not constrained to be genuine.)</sub> | 
 
 
+###### Methods
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>String</sub> | <sub>ToString()</sub> | <sub></sub> | 
+
+
 #### `SigStatEvents`
 
 <sub>Standard event identifiers used by the SigStat system</sub>

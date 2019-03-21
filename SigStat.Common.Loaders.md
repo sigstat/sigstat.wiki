@@ -113,6 +113,28 @@ public class SigStat.Common.Loaders.MCYTLoader
 | <sub>void</sub> | <sub>LoadSignature(Signature, MemoryStream, Boolean)</sub> | <sub>Loads one signature from specified stream.</sub> | 
 
 
+#### `SigComp11DutchLoader`
+
+```csharp
+public class SigStat.Common.Loaders.SigComp11DutchLoader
+    : DataSetLoader, IDataSetLoader, ILoggerObject
+
+```
+
+###### Methods
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>IEnumerable<Signer></sub> | <sub>EnumerateSigners(Predicate<Signer>)</sub> | <sub></sub> | 
+
+
+###### Static Methods
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>void</sub> | <sub>LoadSignature(Signature, MemoryStream, Boolean)</sub> | <sub>Loads one signature from specified stream.</sub> | 
+
+
 #### `Svc2004`
 
 <sub>Set of features containing raw data loaded from SVC2004-format database.</sub>
