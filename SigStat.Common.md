@@ -97,6 +97,8 @@ public class SigStat.Common.DistanceMatrix<TRowKey, TColumnKey, TValue>
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
+| <sub>Boolean</sub> | <sub>ContainsKey(TRowKey, TColumnKey)</sub> | <sub></sub> | 
+| <sub>IEnumerable<TValue></sub> | <sub>GetValues()</sub> | <sub></sub> | 
 | <sub>Object[,]</sub> | <sub>ToArray()</sub> | <sub></sub> | 
 | <sub>Boolean</sub> | <sub>TryGetValue(TRowKey, TColumnKey, TValue&)</sub> | <sub></sub> | 
 
@@ -300,6 +302,38 @@ public static class SigStat.Common.MathHelper
 | <sub>Double</sub> | <sub>Min(Double, Double, Double)</sub> | <sub>Returns the smallest of the three double parameters</sub> | 
 
 
+#### `McytSampler1`
+
+```csharp
+public class SigStat.Common.McytSampler1
+    : Sampler
+
+```
+
+#### `McytSampler2`
+
+```csharp
+public class SigStat.Common.McytSampler2
+    : Sampler
+
+```
+
+#### `McytSampler3`
+
+```csharp
+public class SigStat.Common.McytSampler3
+    : Sampler
+
+```
+
+#### `McytSampler4`
+
+```csharp
+public class SigStat.Common.McytSampler4
+    : Sampler
+
+```
+
 #### `Origin`
 
 <sub>Represents our knowledge on the origin of a signature.</sub>
@@ -454,10 +488,34 @@ public static class SigStat.Common.SigStatEvents
 | <sub>EventId</sub> | <sub>VerifierEvent</sub> | <sub>Events originating from a verifier</sub> | 
 
 
-#### `SVC2004Sampler`
+#### `SVC2004Sampler1`
 
 ```csharp
-public class SigStat.Common.SVC2004Sampler
+public class SigStat.Common.SVC2004Sampler1
+    : Sampler
+
+```
+
+#### `SVC2004Sampler2`
+
+```csharp
+public class SigStat.Common.SVC2004Sampler2
+    : Sampler
+
+```
+
+#### `SVC2004Sampler3`
+
+```csharp
+public class SigStat.Common.SVC2004Sampler3
+    : Sampler
+
+```
+
+#### `SVC2004Sampler4`
+
+```csharp
+public class SigStat.Common.SVC2004Sampler4
     : Sampler
 
 ```

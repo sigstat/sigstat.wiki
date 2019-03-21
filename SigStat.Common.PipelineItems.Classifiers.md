@@ -35,7 +35,7 @@ public class SigStat.Common.PipelineItems.Classifiers.DtwSignerModel
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
-| <sub>Double[,]</sub> | <sub>DistanceMatrix</sub> | <sub>DTW distance matrix of the genuine signatures</sub> | 
+| <sub>DistanceMatrix<String, String, Double></sub> | <sub>DistanceMatrix</sub> | <sub>DTW distance matrix of the genuine signatures</sub> | 
 | <sub>Double</sub> | <sub>Threshold</sub> | <sub>A threshold, that will be used for classification. Signatures with  an average DTW distance from the genuines above this threshold will  be classified as forgeries</sub> | 
 
 
@@ -43,7 +43,7 @@ public class SigStat.Common.PipelineItems.Classifiers.DtwSignerModel
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
-| <sub>List<Double[][]></sub> | <sub>GenuineSignatures</sub> | <sub>A list a of genuine signatures used for training</sub> | 
+| <sub>List<KeyValuePair<String, Double[][]>></sub> | <sub>GenuineSignatures</sub> | <sub>A list a of genuine signatures used for training</sub> | 
 
 
 #### `OptimalDtwClassifier`
