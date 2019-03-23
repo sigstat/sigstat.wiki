@@ -58,6 +58,7 @@ public class SigStat.Common.PipelineItems.Classifiers.OptimalDtwClassifier
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
+| <sub>Func<Double[], Double[], Double></sub> | <sub>DistanceFunction</sub> | <sub></sub> | 
 | <sub>List<FeatureDescriptor></sub> | <sub>Features</sub> | <sub></sub> | 
 | <sub>Sampler</sub> | <sub>Sampler</sub> | <sub></sub> | 
 

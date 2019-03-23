@@ -11,6 +11,7 @@ public class SigStat.Common.Helpers.BenchmarkConfig
 | --- | --- | --- | 
 | <sub>String</sub> | <sub>Classifier</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Database</sub> | <sub></sub> | 
+| <sub>String</sub> | <sub>Distance</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Features</sub> | <sub></sub> | 
 | <sub>String</sub> | <sub>Interpolation</sub> | <sub></sub> | 
 | <sub>Double</sub> | <sub>ResamplingParam</sub> | <sub></sub> | 

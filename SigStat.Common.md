@@ -103,6 +103,38 @@ public class SigStat.Common.DistanceMatrix<TRowKey, TColumnKey, TValue>
 | <sub>Boolean</sub> | <sub>TryGetValue(TRowKey, TColumnKey, TValue&)</sub> | <sub></sub> | 
 
 
+#### `DutchSampler1`
+
+```csharp
+public class SigStat.Common.DutchSampler1
+    : Sampler
+
+```
+
+#### `DutchSampler2`
+
+```csharp
+public class SigStat.Common.DutchSampler2
+    : Sampler
+
+```
+
+#### `DutchSampler3`
+
+```csharp
+public class SigStat.Common.DutchSampler3
+    : Sampler
+
+```
+
+#### `DutchSampler4`
+
+```csharp
+public class SigStat.Common.DutchSampler4
+    : Sampler
+
+```
+
 #### `ErrorRate`
 
 ```csharp
