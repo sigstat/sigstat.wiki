@@ -90,7 +90,9 @@ public class SigStat.Common.Helpers.SerializationHelper
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
 | <sub>T</sub> | <sub>Deserialize(String)</sub> | <sub></sub> | 
-| <sub>String</sub> | <sub>Serialize(T)</sub> | <sub></sub> | 
+| <sub>T</sub> | <sub>DeserializeFromFile(String)</sub> | <sub></sub> | 
+| <sub>String</sub> | <sub>JsonSerialize(T)</sub> | <sub></sub> | 
+| <sub>void</sub> | <sub>JsonSerializeToFile(T, String)</sub> | <sub></sub> | 
 
 
 #### `SimpleConsoleLogger`
