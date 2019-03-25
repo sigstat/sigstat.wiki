@@ -56,6 +56,23 @@ public class SigStat.Common.Helpers.FeatureDescriptorJsonConverter
 | <sub>void</sub> | <sub>WriteJson(JsonWriter, Object, JsonSerializer)</sub> | <sub></sub> | 
 
 
+#### `FeatureDescriptorTJsonConverter`
+
+```csharp
+public class SigStat.Common.Helpers.FeatureDescriptorTJsonConverter
+    : JsonConverter
+
+```
+
+###### Methods
+
+| <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
+| --- | --- | --- | 
+| <sub>Boolean</sub> | <sub>CanConvert(Type)</sub> | <sub></sub> | 
+| <sub>Object</sub> | <sub>ReadJson(JsonReader, Type, Object, JsonSerializer)</sub> | <sub></sub> | 
+| <sub>void</sub> | <sub>WriteJson(JsonWriter, Object, JsonSerializer)</sub> | <sub></sub> | 
+
+
 #### `IProgress`
 
 <sub>Enables progress tracking by expsoing the `SigStat.Common.Helpers.IProgress.Progress` property and the `SigStat.Common.Helpers.IProgress.ProgressChanged` event.</sub>

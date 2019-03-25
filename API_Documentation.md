@@ -57,6 +57,7 @@
 
 - [<sub>BenchmarkConfig</sub>](SigStat.Common.Helpers#benchmarkconfig)
 - [<sub>FeatureDescriptorJsonConverter</sub>](SigStat.Common.Helpers#featuredescriptorjsonconverter)
+- [<sub>FeatureDescriptorTJsonConverter</sub>](SigStat.Common.Helpers#featuredescriptortjsonconverter)
 - [<sub>IProgress</sub>](SigStat.Common.Helpers#iprogress)
 - [<sub>SerializationHelper</sub>](SigStat.Common.Helpers#serializationhelper)
 - [<sub>SimpleConsoleLogger</sub>](SigStat.Common.Helpers#simpleconsolelogger)
