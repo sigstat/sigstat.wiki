@@ -60,7 +60,7 @@ public class SigStat.Common.BasicMetadataExtraction
 
 | <sub>Type</sub> | <sub>Name</sub> | <sub>Summary</sub> | 
 | --- | --- | --- | 
-| <sub>Double</sub> | <sub>Trim</sub> | <sub>Represents theratio of significant pixels that should be trimmed  from each side while calculating `SigStat.Common.Features.TrimmedBounds`</sub> | 
+| <sub>Double</sub> | <sub>Trim</sub> | <sub></sub> | 
 
 
 #### `BenchmarkResults`
