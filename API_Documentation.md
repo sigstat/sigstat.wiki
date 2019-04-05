@@ -62,16 +62,13 @@
 - [<sub>SerializationHelper</sub>](SigStat.Common.Helpers#serializationhelper)
 - [<sub>SimpleConsoleLogger</sub>](SigStat.Common.Helpers#simpleconsolelogger)
 
-## [SigStat.Common.Helpers.Excel](SigStat.Common.Helpers.Excel)
+## [SigStat.Common.Helpers.Excel.Level](SigStat.Common.Helpers.Excel.Level)
 
-- [<sub>ExcelHelper</sub>](SigStat.Common.Helpers.Excel#excelhelper)
-- [<sub>HierarchyElement</sub>](SigStat.Common.Helpers.Excel#hierarchyelement)
+- [<sub>TextLevel</sub>](SigStat.Common.Helpers.Excel.Level#textlevel)
 
 ## [SigStat.Common.Helpers.Excel.Palette](SigStat.Common.Helpers.Excel.Palette)
 
-- [<sub>ExcelColor</sub>](SigStat.Common.Helpers.Excel.Palette#excelcolor)
 - [<sub>Palette</sub>](SigStat.Common.Helpers.Excel.Palette#palette)
-- [<sub>PaletteStorage</sub>](SigStat.Common.Helpers.Excel.Palette#palettestorage)
 
 ## [SigStat.Common.Loaders](SigStat.Common.Loaders)
 
